@@ -42,7 +42,9 @@ const Strong = styled.strong`
   color: ${({ theme }) => theme.text_primary};
 `;
 
-const Anchor = styled.a`
+const Anchor = styled.a.attrs(({ href }) =>
+  /^https?:\/\//.test(href || '') ? { target: '_blank', rel: 'noopener noreferrer' } : {}
+)`
   color: ${({ theme }) => theme.primary};
   text-decoration: none;
   font-weight: 500;

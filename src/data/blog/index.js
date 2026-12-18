@@ -8,10 +8,22 @@ import React from 'react';
  */
 export const blogPosts = [
   {
+    slug: 'rising-star-matters-offsite-2026',
+    title: 'Rising Star: Two Days at the Matters.AI Offsite',
+    description: 'On 21-22 August 2026 the Matters.AI team went offsite at Aldovia Resort, Bengaluru. Day 2 brought security leaders into the room, and I received the Rising Star Award.',
+    date: 'Dec 2026',
+    published: '2026-12',
+    readTime: '4 min read',
+    tags: ['Matters.AI', 'Offsite', 'Award'],
+    cover: '/blog/images/rising-star-award.webp',
+    component: React.lazy(() => import('./rising-star-matters-offsite-2026.mdx')),
+  },
+  {
     slug: 'rethinking-enterprise-reporting',
     title: 'Rethinking Enterprise Reporting from First Principles',
-    description: 'How I rebuilt PDF report generation at Matters.AI - reducing development time from 30 days to 1-2 days during a 15-day hackathon.',
+    description: 'How I cut PDF report development at Matters.AI from ~30 days to 1-2 days in a 15-day hackathon - one of the winning projects.',
     date: 'Feb 2026',
+    published: '2026-02',
     readTime: '6 min read',
     tags: ['System Design', 'PDF Service', 'Hackathon'],
     cover: '/blog/images/kishan-dr-matters-ai.webp',

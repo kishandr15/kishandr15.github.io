@@ -41,6 +41,11 @@ const Grid = styled.div`
   flex-wrap: wrap;
 `;
 
+const TitleLink = styled.a`
+  color: inherit;
+  text-decoration: none;
+`;
+
 const Card = styled(motion.article)`
   background: ${({ theme }) => theme.card};
   border: 1px solid ${({ theme }) => theme.card_border};
@@ -144,7 +149,14 @@ const BlogPreview = () => {
           >
             {post.cover && <CardImage src={post.cover} alt={post.title} loading="lazy" />}
             <CardBody>
-              <CardTitle>{post.title}</CardTitle>
+              <CardTitle>
+                <TitleLink
+                  href={`/blog/${post.slug}`}
+                  onClick={(e) => { e.preventDefault(); e.stopPropagation(); navigate(`/blog/${post.slug}`); }}
+                >
+                  {post.title}
+                </TitleLink>
+              </CardTitle>
               <CardDescription>{post.description}</CardDescription>
               <CardMeta>
                 <span>{post.date}</span>

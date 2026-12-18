@@ -16,6 +16,7 @@ const today = new Date().toISOString().split('T')[0];
 
 const sitemapData = [
   { url: 'https://kishandr.vercel.app/', lastmod: today, changefreq: 'monthly', priority: '1.0', description: 'Homepage' },
+  { url: 'https://kishandr.vercel.app/blog/rising-star-matters-offsite-2026', lastmod: today, changefreq: 'yearly', priority: '0.8', description: 'Blog: Rising Star at the Matters.AI Offsite' },
   { url: 'https://kishandr.vercel.app/blog/rethinking-enterprise-reporting', lastmod: today, changefreq: 'yearly', priority: '0.8', description: 'Blog: Rethinking Enterprise Reporting' },
 ];
 
