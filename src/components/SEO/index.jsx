@@ -4,7 +4,7 @@ import { Bio } from '../../data/constants'
 const SEO = ({ title, description, image, url }) => {
   const defaultTitle = `${Bio.name} - Software Engineer (SDE-2) at Matters.AI | Portfolio`
   const defaultDescription = "Kishan DR (Kishan D R) - Software Engineer (SDE-2) at Matters.AI, building an AI-native data security platform. Full-stack: React, TypeScript, Python, PostgreSQL. Projects, experience and resume."
-  const defaultImage = "https://kishandr.vercel.app/og-image.jpg"
+  const defaultImage = "https://kishandr.vercel.app/og-image.jpg?v=2"
   const defaultUrl = "https://kishandr.vercel.app/"
 
   const seo = {
