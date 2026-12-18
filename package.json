@@ -1,6 +1,9 @@
 {
   "name": "kishan-dr-portfolio",
   "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "@craco/craco": "^7.1.0",
     "@emotion/react": "^11.14.0",
