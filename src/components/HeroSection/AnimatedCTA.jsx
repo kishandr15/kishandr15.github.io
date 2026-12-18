@@ -50,16 +50,6 @@ const Button = styled(motion.a)`
   }
 `;
 
-const PrimaryButton = styled(Button)`
-  background: ${({ theme }) => theme.primary};
-  color: ${({ theme }) => theme.white};
-  border: none;
-
-  &:hover {
-    opacity: 0.9;
-  }
-`;
-
 const SecondaryButton = styled(Button)`
   background: transparent;
   color: ${({ theme }) => theme.text_primary};
@@ -70,10 +60,10 @@ const SecondaryButton = styled(Button)`
   }
 `;
 
-const AnimatedCTA = ({ resumeLink = '#', contactLink = '#contact' }) => {
+const AnimatedCTA = ({ resumeLink }) => {
   return (
     <CTAContainer>
-      <PrimaryButton
+      <SecondaryButton
         href={resumeLink}
         target="_blank"
         rel="noopener noreferrer"
@@ -86,19 +76,6 @@ const AnimatedCTA = ({ resumeLink = '#', contactLink = '#contact' }) => {
         onClick={() => trackEvent('Clicked Resume', { url: resumeLink })}
       >
         View Resume
-      </PrimaryButton>
-
-      <SecondaryButton
-        href={contactLink}
-        as={motion.a}
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.5, duration: 0.4 }}
-        whileHover={{ scale: 1.02 }}
-        whileTap={{ scale: 0.98 }}
-        onClick={() => trackEvent('Clicked Get In Touch')}
-      >
-        Get In Touch
       </SecondaryButton>
     </CTAContainer>
   );

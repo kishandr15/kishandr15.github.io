@@ -4,41 +4,48 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes" />
     
-    <!-- Google tag (gtag.js) - Load early for better detection -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2EMM7TTM9F"></script>
+    <!-- Google tag (gtag.js): queued now, script fetched after the page has loaded -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-2EMM7TTM9F');
+      window.addEventListener('load', function () {
+        var load = function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-2EMM7TTM9F';
+          document.head.appendChild(s);
+        };
+        if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 3000 });
+        else setTimeout(load, 1500);
+      });
     </script>
     
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="theme-color" content="#08091A" />
-    <meta name="keywords" content="Kishan D R Portfolio, kishan dr portfolio, Kishan DR, kishan dr, Kishan D R, kishan d r, kidhandr, kidhandr portfolio, kishandr portfolio, Channarayapatna, kishan channarayapatna, Kishan D R Channarayapatna, kishan matters.ai, matters.ai, Web Developer, Software Engineer, Frontend Developer, React Developer, Kishan DR projects, Kishan DR resume, Kishan DR GitHub" />
-    <meta name="description" content="Kishan D R - Frontend Developer at Matters.AI | Software Engineer specializing in React, TypeScript, and Angular. Explore my portfolio (kidhandr) for enterprise-grade projects, skills, and innovative solutions based in Channarayapatna." />
-    <meta name="author" content="Kishan D R" />
+    <meta name="keywords" content="Kishan DR, Kishan D R, kishandr, kishandr15, Kishan DR portfolio, Kishan DR software engineer, Kishan DR Matters.AI, Kishan Matters AI, Kishan DR resume, Kishan DR GitHub, Kishan DR LinkedIn, Kishan DR Bengaluru, Kishan DR Channarayapatna, Kishan DR AIT Chikmagalur" />
+    <meta name="description" content="Kishan DR (Kishan D R) - Software Engineer (SDE-2) at Matters.AI, building an AI-native data security platform. Full-stack: React, TypeScript, Python, PostgreSQL. Projects, experience and resume." />
+    <meta name="author" content="Kishan DR" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <link rel="canonical" href="https://kishandr.online/" />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kishandr.online/" />
-    <meta property="og:title" content="Kishan D R - Frontend Developer Portfolio" />
-    <meta property="og:description" content="Frontend Developer & Software Engineer specializing in React, TypeScript, and modern web technologies. Explore my projects, skills, and experience." />
-    <meta property="og:image" content="https://kishandr.online/og-image.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="Kishan D R Portfolio" />
+    <meta property="og:url" content="https://kishandr.vercel.app/" />
+    <meta property="og:title" content="Kishan DR - Software Engineer (SDE-2) at Matters.AI | Portfolio" />
+    <meta property="og:description" content="I build software that keeps sensitive data safe. As an SDE-2 at Matters.AI, I take features from first sketch to production, across interface, API and data." />
+    <meta property="og:image" content="https://kishandr.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="1600" />
+    <meta property="og:site_name" content="Kishan DR" />
     <meta property="og:locale" content="en_US" />
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://kishandr.online/" />
-    <meta name="twitter:title" content="Kishan D R - Frontend Developer Portfolio" />
-    <meta name="twitter:description" content="Frontend Developer & Software Engineer specializing in React, TypeScript, and modern web technologies." />
-    <meta name="twitter:image" content="https://kishandr.online/og-image.jpg" />
-    <meta name="twitter:creator" content="@KishanDR15" />
+    <meta name="twitter:url" content="https://kishandr.vercel.app/" />
+    <meta name="twitter:title" content="Kishan DR - Software Engineer (SDE-2) at Matters.AI | Portfolio" />
+    <meta name="twitter:description" content="I build software that keeps sensitive data safe. As an SDE-2 at Matters.AI, I take features from first sketch to production, across interface, API and data." />
+    <meta name="twitter:image" content="https://kishandr.vercel.app/og-image.jpg" />
     
     <!-- Additional SEO -->
     <meta name="geo.region" content="IN-KA" />
@@ -51,20 +58,19 @@
       {
         "@context": "https://schema.org",
         "@type": "Person",
-        "name": "Kishan D R",
-        "alternateName": ["Kishan DR", "kishan dr", "Kishan D R", "kishan d r", "kidhandr", "Kishan Channarayapatna"],
-        "url": "https://kishandr.online/",
-        "image": "https://kishandr.online/og-image.jpg",
-        "email": "kishandr15@gmail.com",
+        "name": "Kishan DR",
+        "alternateName": ["Kishan D R", "Kishan D.R.", "KishanDR", "kishandr", "kishandr15"],
+        "url": "https://kishandr.vercel.app/",
+        "image": "https://kishandr.vercel.app/og-image.jpg",
         "sameAs": [
           "https://github.com/kishandr15",
-          "https://www.linkedin.com/in/kishandr/",
-          "https://twitter.com/KishanDR15"
+          "https://www.linkedin.com/in/kishandr/"
         ],
-        "jobTitle": "Frontend Developer, Software Engineer",
+        "jobTitle": "Software Engineer (SDE-2)",
         "worksFor": {
           "@type": "Organization",
-          "name": "Matters.AI"
+          "name": "Matters.AI",
+          "url": "https://www.matters.ai"
         },
         "address": {
           "@type": "PostalAddress",
@@ -72,15 +78,16 @@
           "addressRegion": "Hassan",
           "addressCountry": "IN"
         },
-        "description": "Frontend Developer & Software Engineer with expertise in React, TypeScript, Angular, and modern web technologies. Building enterprise-grade applications with 3+ years of experience.",
+        "description": "I build software that keeps sensitive data safe. As an SDE-2 at Matters.AI, I take features from first sketch to production, across interface, API and data.",
         "knowsAbout": [
           "React",
           "TypeScript",
-          "JavaScript",
-          "Angular",
-          "Frontend Development",
-          "Web Development",
-          "Software Engineering"
+          "Python",
+          "PostgreSQL",
+          "Full-Stack Development",
+          "Data Security",
+          "LLM Agent Workflows",
+          "Server-Sent Events"
         ],
         "alumniOf": {
           "@type": "EducationalOrganization",
@@ -92,32 +99,12 @@
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "Kishan D R Portfolio",
-        "url": "https://kishandr.online/",
-        "description": "Frontend Developer Portfolio showcasing projects, skills, and experience",
+        "name": "Kishan DR",
+        "url": "https://kishandr.vercel.app/",
         "author": {
           "@type": "Person",
-          "name": "Kishan D R"
-        },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://kishandr.online/?q={search_term_string}",
-          "query-input": "required name=search_term_string"
+          "name": "Kishan DR"
         }
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Kishan D R - Frontend Development Services",
-        "description": "Frontend development services specializing in React, TypeScript, and modern web technologies",
-        "provider": {
-          "@type": "Person",
-          "name": "Kishan D R"
-        },
-        "areaServed": "Worldwide",
-        "serviceType": "Web Development, Frontend Development, Software Engineering"
       }
     </script>
 
@@ -129,10 +116,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://img.icons8.com" crossorigin />
-    <link rel="dns-prefetch" href="https://img.icons8.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" />
 
-    <title>Kishan D R - Frontend Developer & Software Engineer | Portfolio</title>
+    <title>Kishan DR - Software Engineer (SDE-2) at Matters.AI | Portfolio</title>
   </head>
   <body>
     <div id="root"></div>

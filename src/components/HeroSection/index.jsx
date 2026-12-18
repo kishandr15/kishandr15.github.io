@@ -1,11 +1,11 @@
 import React, { Suspense } from 'react'
 import { motion } from 'framer-motion'
-import AnimatedCTA from './AnimatedCTA'
+// import AnimatedCTA from './AnimatedCTA'
 import { HeroContainer, HeroLeftContainer, Img, HeroRightContainer, HeroInnerContainer, TextLoop, Title, Span, SubTitle, SocialMediaIcons, SocialMediaIcon } from './HeroStyle'
-import HeroImg from '../../images/HeroImage.jpeg'
+import HeroImg from '../../images/HeroImage.webp'
 import Typewriter from 'typewriter-effect';
 import { Bio } from '../../data/constants';
-import { FaGithub, FaLinkedin, FaTwitter, FaWhatsapp } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import { trackEvent } from '../../utils/analytics';
 import { useTheme } from '../../contexts/ThemeContext';
 
@@ -75,7 +75,7 @@ const HeroSection = () => {
                             <SubTitle>{Bio.description}</SubTitle>
                         </motion.div>
 
-                        <AnimatedCTA resumeLink={Bio.resume} contactLink="#contact" />
+                        {/* <AnimatedCTA resumeLink={Bio.resume} /> */}
 
                         <motion.div
                             initial={{ opacity: 0 }}
@@ -86,13 +86,12 @@ const HeroSection = () => {
                                 {[
                                     { href: Bio.github, icon: FaGithub, label: 'GitHub' },
                                     { href: Bio.linkedin, icon: FaLinkedin, label: 'LinkedIn' },
-                                    { href: Bio.twitter, icon: FaTwitter, label: 'Twitter' },
-                                    { href: Bio.whatsapp, icon: FaWhatsapp, label: 'WhatsApp' },
+                                    { href: `mailto:${Bio.email}`, icon: FaEnvelope, label: 'Email' },
                                 ].map(({ href, icon: Icon, label }, index) => (
                                     <SocialMediaIcon
                                         key={label}
                                         href={href}
-                                        target="_blank"
+                                        target={href.startsWith('mailto:') ? undefined : '_blank'}
                                         rel="noopener noreferrer"
                                         aria-label={label}
                                         tabIndex={0}
@@ -120,7 +119,9 @@ const HeroSection = () => {
                         >
                             <Img
                                 src={HeroImg}
-                                alt="Kishan D R - Frontend Developer & Software Engineer Portfolio"
+                                alt="Kishan DR, Software Engineer at Matters.AI"
+                                width={720}
+                                height={720}
                                 loading="eager"
                                 fetchpriority="high"
                             />

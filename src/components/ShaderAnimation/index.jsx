@@ -11,6 +11,11 @@ const Container = styled.div`
   overflow: hidden;
   opacity: ${({ $isDark }) => ($isDark ? 0.6 : 0.4)};
   z-index: 0;
+  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 40%, #000 75%);
+
+  @media (max-width: 960px) {
+    mask-image: linear-gradient(to bottom, #000 0%, #000 35%, rgba(0, 0, 0, 0.2) 65%);
+  }
 `;
 
 const vertexShader = `
@@ -104,7 +109,14 @@ export const ShaderAnimation = ({ isDark = true }) => {
     const mesh = new THREE.Mesh(geometry, material);
     scene.add(mesh);
 
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    } catch {
+      geometry.dispose();
+      material.dispose();
+      return undefined;
+    }
     renderer.setClearColor(0x000000, 0);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 

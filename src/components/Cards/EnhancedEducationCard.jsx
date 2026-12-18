@@ -25,7 +25,7 @@ const Card = styled(motion.div)`
   @media only screen and (max-width: 768px) {
     padding: 16px 20px;
     gap: 10px;
-    width: 300px;
+    width: 100%;
   }
 `;
 
@@ -88,32 +88,6 @@ const Date = styled.div`
   }
 `;
 
-const Grade = styled.div`
-  font-size: 14px;
-  font-weight: 500;
-  color: ${({ theme }) => theme.text_secondary};
-
-  b {
-    color: ${({ theme }) => theme.text_primary};
-  }
-
-  @media only screen and (max-width: 768px) {
-    font-size: 13px;
-  }
-`;
-
-const Description = styled.div`
-  width: 100%;
-  font-size: 13px;
-  font-weight: 400;
-  color: ${({ theme }) => theme.text_secondary};
-  line-height: 1.6;
-
-  @media only screen and (max-width: 768px) {
-    font-size: 12px;
-  }
-`;
-
 const EnhancedEducationCard = ({ education, index = 0 }) => {
   return (
     <Card>
@@ -128,10 +102,9 @@ const EnhancedEducationCard = ({ education, index = 0 }) => {
           <Name>{education.school}</Name>
           <Degree>{education.degree}</Degree>
           <Date>{education.date}</Date>
+          {education.grade && <Date>Grade: {education.grade}</Date>}
         </Body>
       </Top>
-      <Grade><b>Grade: </b>{education.grade}</Grade>
-      <Description>{education.desc}</Description>
     </Card>
   );
 };

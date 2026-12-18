@@ -22,7 +22,6 @@ const Experience = React.lazy(() => import('./components/Experience'));
 const Education = React.lazy(() => import('./components/Education'));
 const Skills = React.lazy(() => import('./components/Skills'));
 const Projects = React.lazy(() => import('./components/Projects'));
-const Contact = React.lazy(() => import('./components/Contact'));
 const Footer = React.lazy(() => import('./components/Footer'));
 const BlogPost = React.lazy(() => import('./components/Blog/BlogPost'));
 
@@ -155,7 +154,7 @@ const AppContent = () => {
               </ErrorBoundary>
 
               <Wrapper>
-                <ErrorBoundary sectionName="Education & Contact">
+                <ErrorBoundary sectionName="Education">
                   <Suspense fallback={<SkeletonLoader height="500px" />}>
                     <Education />
                   </Suspense>
@@ -163,14 +162,6 @@ const AppContent = () => {
               </Wrapper>
 
               <BlogPreview />
-
-              <Wrapper>
-                <ErrorBoundary sectionName="Contact">
-                  <Suspense fallback={<SkeletonLoader height="400px" />}>
-                    <Contact />
-                  </Suspense>
-                </ErrorBoundary>
-              </Wrapper>
 
               <ErrorBoundary sectionName="Footer">
                 <Suspense fallback={null}>

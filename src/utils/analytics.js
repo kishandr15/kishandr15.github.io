@@ -14,7 +14,7 @@ export const trackEvent = (eventName, props = {}) => {
 
 export const trackPageView = (path) => {
   if (isGAvailable()) {
-    window.gtag('config', process.env.REACT_APP_GA_MEASUREMENT_ID || 'G-2EMM7TTM9F', {
+    window.gtag('config', 'G-2EMM7TTM9F', {
       page_path: path,
       page_title: document.title,
     });

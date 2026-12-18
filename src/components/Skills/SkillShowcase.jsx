@@ -121,7 +121,7 @@ const SkillImage = styled.img`
   width: 18px;
   height: 18px;
   ${({ $darkInvert, theme }) =>
-    $darkInvert && theme.bg === '#0A0A0B' && `filter: invert(1) brightness(2);`}
+    $darkInvert && theme.bg === '#0A0A0B' && `filter: invert(1) hue-rotate(180deg) brightness(2);`}
 
   @media (max-width: 768px) {
     width: 16px;
@@ -221,13 +221,22 @@ const SkillShowcase = ({ skill, index, isExpanded, onToggle }) => {
                 'Implementing caching strategies for improved performance',
             ]
         },
-        'Others': {
-            description: 'Leveraging modern development tools, DevOps practices, and emerging technologies to enhance productivity and code quality.',
+        'AI & Real-time': {
+            description: 'Building AI agent experiences and real-time interfaces that stream responses as they happen.',
+            proficiency: 80,
+            useCases: [
+                'Building streaming chat UIs for LLM agent workflows',
+                'Streaming live agent events over SSE and the AG-UI protocol',
+                'Shipping faster with agentic coding tools like Claude Code',
+            ]
+        },
+        'Tooling': {
+            description: 'Shipping and running software with version control, containers, monitoring, and product analytics.',
             proficiency: 80,
             useCases: [
                 'Containerizing applications with Docker',
-                'Implementing machine learning models for predictive analytics',
-                'Ensuring code quality with comprehensive testing strategies',
+                'Tracking errors and product usage with Sentry and PostHog',
+                'Designing systems before building them',
             ]
         }
     };

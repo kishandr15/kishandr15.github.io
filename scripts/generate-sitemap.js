@@ -12,56 +12,11 @@
 const fs = require('fs');
 const path = require('path');
 
+const today = new Date().toISOString().split('T')[0];
+
 const sitemapData = [
-  {
-    url: 'https://kishandr.online/',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'weekly',
-    priority: '1.0',
-    description: 'Homepage'
-  },
-  {
-    url: 'https://kishandr.online/#about',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: '0.9',
-    description: 'About Section'
-  },
-  {
-    url: 'https://kishandr.online/#skills',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: '0.9',
-    description: 'Skills Section'
-  },
-  {
-    url: 'https://kishandr.online/#experience',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: '0.9',
-    description: 'Experience Section'
-  },
-  {
-    url: 'https://kishandr.online/#projects',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'weekly',
-    priority: '0.9',
-    description: 'Projects Section'
-  },
-  {
-    url: 'https://kishandr.online/#education',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: '0.8',
-    description: 'Education Section'
-  },
-  {
-    url: 'https://kishandr.online/#contact',
-    lastmod: new Date().toISOString().split('T')[0],
-    changefreq: 'monthly',
-    priority: '0.8',
-    description: 'Contact Section'
-  }
+  { url: 'https://kishandr.vercel.app/', lastmod: today, changefreq: 'monthly', priority: '1.0', description: 'Homepage' },
+  { url: 'https://kishandr.vercel.app/blog/rethinking-enterprise-reporting', lastmod: today, changefreq: 'yearly', priority: '0.8', description: 'Blog: Rethinking Enterprise Reporting' },
 ];
 
 const generateSitemapXML = () => {

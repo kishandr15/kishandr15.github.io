@@ -171,7 +171,7 @@ const EnhancedProjectCard = ({ project, setOpenModal }) => {
       <Content>
         <Header>
           <Title>{project.title}</Title>
-          <Date>{project.date}</Date>
+          <Date>{[project.date, project.org].filter(Boolean).join(' | ')}</Date>
         </Header>
 
         <Description>{project.description}</Description>

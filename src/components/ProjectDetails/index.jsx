@@ -169,7 +169,7 @@ const index = ({ openModal, setOpenModal }) => {
                         decoding="async"
                     />
                     <Title>{project?.title}</Title>
-                    <Date>{project.date}</Date>
+                    <Date>{[project.date, project.org].filter(Boolean).join(' | ')}</Date>
                     <Tags>
                         {project?.tags.map((tag) => (
                             <Tag>{tag}</Tag>

@@ -117,10 +117,7 @@ const Experience = () => {
                                 display: 'none',
                             },
                             '@media (max-width: 660px)': {
-                                paddingLeft: '16px',
-                                '& .MuiTimelineSeparator-root': {
-                                    marginRight: '16px',
-                                },
+                                paddingLeft: 0,
                             },
                         }}
                     >
@@ -135,7 +132,7 @@ const Experience = () => {
                                     sx={{
                                         '@media (max-width: 660px)': {
                                             order: 2,
-                                            marginRight: '16px',
+                                            marginRight: 0,
                                             paddingRight: '0px',
                                         }
                                     }}
@@ -155,7 +152,7 @@ const Experience = () => {
                                             sx={{
                                                 background: 'currentColor',
                                                 opacity: 0.1,
-                                                width: 1
+                                                width: '1px'
                                             }}
                                         />
                                     )}
@@ -165,6 +162,7 @@ const Experience = () => {
                                     sx={{
                                         py: '12px',
                                         px: 2,
+                                        '@media (max-width: 660px)': { pl: 0, pr: '12px' },
                                         display: 'flex',
                                         flexDirection: 'column',
                                     }}

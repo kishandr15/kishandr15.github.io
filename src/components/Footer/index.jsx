@@ -2,9 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import styled from 'styled-components';
 import { useLocation, useNavigate } from 'react-router-dom';
-import TwitterIcon from '@mui/icons-material/Twitter';
+import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import WhatsApp from '@mui/icons-material/WhatsApp';
+import EmailIcon from '@mui/icons-material/Email';
 import { Bio } from '../../data/constants';
 import { RetroGrid } from './RetroGrid';
 
@@ -52,6 +52,11 @@ const Nav = styled.nav`
     flex-wrap: wrap;
     gap: 1rem;
     justify-content: center;
+  }
+
+  @media (max-width: 480px) {
+    max-width: 320px;
+    row-gap: 0;
   }
 `;
 
@@ -176,12 +181,12 @@ const Footer = () => {
 
         <SocialMediaIcons>
           <SocialMediaIcon
-            href={Bio.twitter}
+            href={Bio.github}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Twitter"
+            aria-label="GitHub"
           >
-            <TwitterIcon />
+            <GitHubIcon />
           </SocialMediaIcon>
           <SocialMediaIcon
             href={Bio.linkedin}
@@ -192,17 +197,15 @@ const Footer = () => {
             <LinkedInIcon />
           </SocialMediaIcon>
           <SocialMediaIcon
-            href={Bio.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="WhatsApp"
+            href={`mailto:${Bio.email}`}
+            aria-label="Email"
           >
-            <WhatsApp />
+            <EmailIcon />
           </SocialMediaIcon>
         </SocialMediaIcons>
 
         <Copyright>
-          &copy; 2026 Kishan D R. All rights reserved.
+          &copy; {new Date().getFullYear()} Kishan D R. All rights reserved.
         </Copyright>
       </FooterWrapper>
     </FooterContainer>

@@ -97,10 +97,17 @@ const Education = () => {
           My academic background and qualifications
         </Desc>
         <TimelineSection>
-          <Timeline>
+          <Timeline
+            sx={{
+              '@media (max-width: 768px)': {
+                px: 0,
+                '& .MuiTimelineItem-root::before': { display: 'none' },
+              },
+            }}
+          >
             {education.map((edu, index) => (
               <TimelineItem key={index}>
-                <TimelineContent sx={{ py: '12px', px: 2 }}>
+                <TimelineContent sx={{ py: '12px', px: 2, '@media (max-width: 768px)': { pl: 0, pr: '12px' } }}>
                   <EnhancedEducationCard education={edu} index={index} />
                 </TimelineContent>
                 <TimelineSeparator>
@@ -119,7 +126,7 @@ const Education = () => {
                       sx={{
                         background: 'currentColor',
                         opacity: 0.1,
-                        width: 1
+                        width: '1px'
                       }}
                     />
                   )}

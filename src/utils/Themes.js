@@ -13,7 +13,7 @@ export const lightTheme = {
     // Text
     text_primary: '#171717',
     text_secondary: '#6B6B6B',
-    text_tertiary: '#A3A3A3',
+    text_tertiary: '#737373',
     text_inverse: '#FFFFFF',
 
     // Surfaces
@@ -67,7 +67,7 @@ export const darkTheme = {
     // Text — clean white, not warm
     text_primary: '#F0F0F0',
     text_secondary: '#8B8B8B',
-    text_tertiary: '#555555',
+    text_tertiary: '#858585',
     text_inverse: '#171717',
 
     // Surfaces — subtle depth

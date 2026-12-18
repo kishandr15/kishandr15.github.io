@@ -121,6 +121,52 @@ const Date = styled.div`
   }
 `;
 
+const RoleTimeline = styled.ul`
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+`;
+
+const RoleItem = styled.li`
+  position: relative;
+  padding-left: 18px;
+
+  & + & {
+    margin-top: 10px;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 1px;
+    top: 6px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: ${({ theme }) => theme.text_tertiary};
+  }
+
+  &:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 17px;
+    bottom: -8px;
+    width: 1px;
+    background: ${({ theme }) => theme.card_border};
+  }
+`;
+
+const RoleTitle = styled.div`
+  font-size: 15px;
+  font-weight: 600;
+  color: ${({ theme }) => theme.text_primary};
+
+  @media (max-width: 768px) {
+    font-size: 14px;
+  }
+`;
+
 const ExpandButton = styled(motion.button)`
   background: transparent;
   border: 1px solid ${({ theme }) => theme.card_border};
@@ -133,6 +179,13 @@ const ExpandButton = styled(motion.button)`
   color: ${({ theme }) => theme.text_tertiary};
   transition: all 0.15s ease;
   flex-shrink: 0;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -7px;
+  }
 
   &:hover {
     color: ${({ theme }) => theme.text_primary};
@@ -176,6 +229,10 @@ const Skill = styled.div`
     font-size: 11px;
     padding: 2px 6px;
   }
+`;
+
+const MoreSkill = styled(Skill)`
+  color: ${({ theme }) => theme.text_tertiary};
 `;
 
 const ExpandedContent = styled(motion.div)`
@@ -264,9 +321,26 @@ const EnhancedExperienceCard = ({ experience, isExpanded, onToggle }) => {
                 <Body>
                     <Header>
                         <TitleSection>
-                            <Role>{experience.role}</Role>
-                            <Company>{experience.company}</Company>
-                            <Date>{experience.date}</Date>
+                            {experience.roles ? (
+                                <>
+                                    <Role>{experience.company}</Role>
+                                    <Date>{experience.date}</Date>
+                                    <RoleTimeline>
+                                        {experience.roles.map((r) => (
+                                            <RoleItem key={r.title}>
+                                                <RoleTitle>{r.title}</RoleTitle>
+                                                <Date>{r.date}</Date>
+                                            </RoleItem>
+                                        ))}
+                                    </RoleTimeline>
+                                </>
+                            ) : (
+                                <>
+                                    <Role>{experience.role}</Role>
+                                    <Company>{experience.company}</Company>
+                                    <Date>{experience.date}</Date>
+                                </>
+                            )}
                         </TitleSection>
                         <ExpandButton
                             onClick={handleExpandClick}
@@ -288,7 +362,7 @@ const EnhancedExperienceCard = ({ experience, isExpanded, onToggle }) => {
                         <Skill key={`${experience.role}-skill-${index}`}>{skill}</Skill>
                     ))}
                     {!isExpanded && experience.skills.length > 6 && (
-                        <Skill style={{ opacity: 0.6 }}>+{experience.skills.length - 6} more</Skill>
+                        <MoreSkill>+{experience.skills.length - 6} more</MoreSkill>
                     )}
                 </Skills>
             )}

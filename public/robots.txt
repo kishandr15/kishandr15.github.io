@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /static/
 Disallow: /build/
 
 # Sitemap
-Sitemap: https://kishandr.online/sitemap.xml
+Sitemap: https://kishandr.vercel.app/sitemap.xml

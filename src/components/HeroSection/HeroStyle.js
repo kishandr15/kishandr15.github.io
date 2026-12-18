@@ -96,22 +96,19 @@ export const HeroRightContainer = styled.div`
 
 export const Img = styled.img`
   position: relative;
-  width: 100%;
-  height: 100%;
-  max-width: 360px;
-  max-height: 360px;
+  width: 360px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
   border: 3px solid ${({ theme }) => theme.card_border};
   transition: all 0.3s ease;
 
   @media (max-width: 768px) {
-    max-width: 280px;
-    max-height: 280px;
+    width: 280px;
   }
 
   @media (max-width: 640px) {
-    max-width: 220px;
-    max-height: 220px;
+    width: 220px;
   }
 `;
 

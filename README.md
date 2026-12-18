@@ -2,7 +2,7 @@
 
 A modern, interactive portfolio website showcasing frontend development skills, projects, and experience.
 
-### Weblink: [Live Website](https://kishandr.online/)
+### Weblink: [Live Website](https://kishandr.vercel.app/)
 
 ## 🚀 Features
 
@@ -12,7 +12,6 @@ A modern, interactive portfolio website showcasing frontend development skills, 
 - **Blog**: MDX-powered blog with custom components
 
 ### Unique Features
-- **Particle Background**: Interactive particle effects using TSParticles
 - **Scroll Progress Indicator**: Visual progress bar at the top
 - **Smooth Animations**: Framer Motion animations throughout
 
@@ -20,7 +19,7 @@ A modern, interactive portfolio website showcasing frontend development skills, 
 - **SEO Optimized**: Comprehensive meta tags, Open Graph, and structured data
 - **Accessibility**: WCAG compliant with skip links and keyboard navigation
 - **Performance**: Optimized images, lazy loading, and code splitting
-- **Analytics Ready**: Google Analytics and Mixpanel integration support
+- **Analytics Ready**: Google Analytics integration support
 
 ### Sections
 1. **Hero Section**: Introduction with animated background
@@ -29,7 +28,6 @@ A modern, interactive portfolio website showcasing frontend development skills, 
 4. **Projects**: Portfolio projects with filters
 5. **Education**: Academic background
 6. **Blog**: Technical blog posts with MDX
-7. **Contact**: Contact form with EmailJS integration
 
 ## 🛠️ Technologies Used
 
@@ -37,10 +35,7 @@ A modern, interactive portfolio website showcasing frontend development skills, 
 - **Framer Motion**: Animations
 - **Styled Components**: CSS-in-JS styling
 - **MDX**: Blog content authoring
-- **TSParticles**: Particle effects
 - **React Helmet**: SEO management
-- **EmailJS**: Contact form handling
-- **Mixpanel**: Event analytics
 
 ## 📦 Installation
 
